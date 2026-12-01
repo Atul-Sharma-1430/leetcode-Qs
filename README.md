@@ -234,6 +234,7 @@ To improve problem-solving skills and prepare for technical interviews.
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0836-rectangle-overlap](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/0836-rectangle-overlap) |
+| [1201-ugly-number-iii](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/1352-product-of-the-last-k-numbers) |
 | [1360-number-of-days-between-two-dates](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/1360-number-of-days-between-two-dates) |
 | [1903-largest-odd-number-in-string](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/1903-largest-odd-number-in-string) |
@@ -295,6 +296,7 @@ To improve problem-solving skills and prepare for technical interviews.
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0875-koko-eating-bananas](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/0875-koko-eating-bananas) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/1011-capacity-to-ship-packages-within-d-days) |
+| [1201-ugly-number-iii](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/1201-ugly-number-iii) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
@@ -413,6 +415,7 @@ To improve problem-solving skills and prepare for technical interviews.
 ## Number Theory
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/1201-ugly-number-iii) |
 | [1952-three-divisors](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/1952-three-divisors) |
 | [2427-number-of-common-factors](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/2427-number-of-common-factors) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -428,10 +431,12 @@ To improve problem-solving skills and prepare for technical interviews.
 ## Euclidean Algorithm
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/1201-ugly-number-iii) |
 | [2427-number-of-common-factors](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/2427-number-of-common-factors) |
 ## Greatest Common Divisor
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/1201-ugly-number-iii) |
 | [2427-number-of-common-factors](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/2427-number-of-common-factors) |
 ## Counting
 |  |
@@ -465,4 +470,16 @@ To improve problem-solving skills and prepare for technical interviews.
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/1352-product-of-the-last-k-numbers) |
+## Combinatorics
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/1201-ugly-number-iii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
