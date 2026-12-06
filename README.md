@@ -92,6 +92,7 @@ To improve problem-solving skills and prepare for technical interviews.
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3136-valid-word](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/3136-valid-word) |
 | [3498-reverse-degree-of-a-string](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/3498-reverse-degree-of-a-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3602-hexadecimal-and-hexatrigesimal-conversion](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/3602-hexadecimal-and-hexatrigesimal-conversion) |
 | [3794-reverse-string-prefix](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/3794-reverse-string-prefix) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/3863-minimum-operations-to-sort-a-string) |
@@ -394,6 +395,7 @@ To improve problem-solving skills and prepare for technical interviews.
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3360-stone-removal-game](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/3498-reverse-degree-of-a-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Stack
 |  |
 | ------- |
@@ -410,6 +412,7 @@ To improve problem-solving skills and prepare for technical interviews.
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
 | [2000-reverse-prefix-of-word](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/2000-reverse-prefix-of-word) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Bracket Sequences
 |  |
 | ------- |
