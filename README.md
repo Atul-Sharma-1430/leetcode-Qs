@@ -383,6 +383,7 @@ To improve problem-solving skills and prepare for technical interviews.
 | ------- |
 | [0707-design-linked-list](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/0707-design-linked-list) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/1352-product-of-the-last-k-numbers) |
+| [1603-design-parking-system](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/1603-design-parking-system) |
 ## Geometry
 |  |
 | ------- |
@@ -391,6 +392,7 @@ To improve problem-solving skills and prepare for technical interviews.
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/0067-add-binary) |
+| [1603-design-parking-system](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/1603-design-parking-system) |
 | [2181-merge-nodes-in-between-zeros](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/2181-merge-nodes-in-between-zeros) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2744-find-maximum-number-of-string-pairs](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/2744-find-maximum-number-of-string-pairs) |
@@ -462,6 +464,7 @@ To improve problem-solving skills and prepare for technical interviews.
 ## Counting
 |  |
 | ------- |
+| [1603-design-parking-system](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/1603-design-parking-system) |
 | [2150-find-all-lonely-numbers-in-the-array](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/2150-find-all-lonely-numbers-in-the-array) |
 ## Binary Indexed Tree
 |  |
