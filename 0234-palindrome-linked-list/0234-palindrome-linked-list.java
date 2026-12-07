@@ -9,51 +9,114 @@
  * }
  */
 class Solution {
-    public boolean isPalindrome(ListNode head) {
+    public static ListNode reverse(ListNode node) {
+        ListNode prev = null;
 
-        // calculate length first
-        ListNode temp = head;
-        int len = 0;
+        ListNode curr = node;
+        ListNode next = null;
 
-        while (temp != null) {
-            temp = temp.next;
-            len++;
+        while (curr != null) {
+            next = curr.next;
+            curr.next = prev;
+            prev = curr;
+            curr = next;
         }
 
-        if (len == 1) {
+        return prev;
+    }
+
+    public boolean isPalindrome(ListNode head) {
+        if (head == null || head.next == null) {
             return true;
         }
 
-        // array to store half elements
-        int[] array = new int[len / 2];
-
-        // using slow fast ptr reach middle
         ListNode slow = head;
-        ListNode fast = head;
+        ListNode fast = head.next;
 
-        int i = 0;
+        // Find the middle node
         while (fast != null && fast.next != null) {
-            array[i++] = slow.val;
             slow = slow.next;
             fast = fast.next.next;
         }
 
-        // odd length mein middle element skip 
-        if (len % 2 != 0) {
-            slow = slow.next;
-        }
+        ListNode secondHalf = reverse(slow.next);
 
-        // i from last index of array
-        i = array.length - 1;
+        fast = secondHalf;
+        slow = head;
 
-        // compare elem from end of array with next nodes from middle
-        while (slow != null) {
-            if (slow.val != array[i--]) {
+        while (fast != null) {
+            if (slow.val != fast.val) {
+                reverse(secondHalf);
                 return false;
             }
+
             slow = slow.next;
+            fast = fast.next;
         }
+        reverse(secondHalf);
 
         return true;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        // uses extra space
+        // // calculate length first
+        // ListNode temp = head;
+        // int len = 0;
+
+        // while (temp != null) {
+        //     temp = temp.next;
+        //     len++;
+        // }
+
+        // if (len == 1) {
+        //     return true;
+        // }
+
+        // // array to store half elements
+        // int[] array = new int[len / 2];
+
+        // // using slow fast ptr reach middle
+        // ListNode slow = head;
+        // ListNode fast = head;
+
+        // int i = 0;
+        // while (fast != null && fast.next != null) {
+        //     array[i++] = slow.val;
+        //     slow = slow.next;
+        //     fast = fast.next.next;
+        // }
+
+        // // odd length mein middle element skip 
+        // if (len % 2 != 0) {
+        //     slow = slow.next;
+        // }
+
+        // // i from last index of array
+        // i = array.length - 1;
+
+        // // compare elem from end of array with next nodes from middle
+        // while (slow != null) {
+        //     if (slow.val != array[i--]) {
+        //         return false;
+        //     }
+        //     slow = slow.next;
+        // }
+
+        // return true;
     }
 }
