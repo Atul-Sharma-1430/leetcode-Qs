@@ -350,6 +350,7 @@ To improve problem-solving skills and prepare for technical interviews.
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/0004-median-of-two-sorted-arrays) |
+| [0023-merge-k-sorted-lists](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/0023-merge-k-sorted-lists) |
 | [0190-reverse-bits](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/0191-number-of-1-bits) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/0240-search-a-2d-matrix-ii) |
@@ -379,6 +380,7 @@ To improve problem-solving skills and prepare for technical interviews.
 | [0002-add-two-numbers](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/0002-add-two-numbers) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0021-merge-two-sorted-lists](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/0021-merge-two-sorted-lists) |
+| [0023-merge-k-sorted-lists](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/0023-merge-k-sorted-lists) |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0141-linked-list-cycle](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/0141-linked-list-cycle) |
@@ -529,4 +531,16 @@ To improve problem-solving skills and prepare for technical interviews.
 | ------- |
 | [0141-linked-list-cycle](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/0142-linked-list-cycle-ii) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/0023-merge-k-sorted-lists) |
+## Merge Sort
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/0023-merge-k-sorted-lists) |
+## Tournament Sort
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/0023-merge-k-sorted-lists) |
 <!---LeetCode Topics End-->
