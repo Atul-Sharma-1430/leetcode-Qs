@@ -54,6 +54,7 @@ To improve problem-solving skills and prepare for technical interviews.
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3794-reverse-string-prefix](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/3794-reverse-string-prefix) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/3983-subsequence-after-one-replacement) |
 | [4030-check-ascii-palindromic](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/4030-check-ascii-palindromic) |
 ## String
 |  |
@@ -99,6 +100,7 @@ To improve problem-solving skills and prepare for technical interviews.
 | [3794-reverse-string-prefix](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/3794-reverse-string-prefix) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/3983-subsequence-after-one-replacement) |
 | [4030-check-ascii-palindromic](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/4030-check-ascii-palindromic) |
 ## Dynamic Programming
 |  |
