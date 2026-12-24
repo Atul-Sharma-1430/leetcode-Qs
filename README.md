@@ -265,6 +265,7 @@ To improve problem-solving skills and prepare for technical interviews.
 | [0002-add-two-numbers](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/0002-add-two-numbers) |
 | [0067-add-binary](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/0067-add-binary) |
 | [0172-factorial-trailing-zeroes](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/0172-factorial-trailing-zeroes) |
+| [0319-bulb-switcher](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/0628-maximum-product-of-three-numbers) |
@@ -555,4 +556,8 @@ To improve problem-solving skills and prepare for technical interviews.
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/0023-merge-k-sorted-lists) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
