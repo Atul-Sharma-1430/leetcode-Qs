@@ -39,6 +39,7 @@ To improve problem-solving skills and prepare for technical interviews.
 | [0151-reverse-words-in-a-string](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/0151-reverse-words-in-a-string) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/0160-intersection-of-two-linked-lists) |
 | [0234-palindrome-linked-list](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/0234-palindrome-linked-list) |
+| [0287-find-the-duplicate-number](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0392-is-subsequence](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/0392-is-subsequence) |
@@ -139,6 +140,7 @@ To improve problem-solving skills and prepare for technical interviews.
 | [0162-find-peak-element](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/0162-find-peak-element) |
 | [0209-minimum-size-subarray-sum](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/0209-minimum-size-subarray-sum) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/0240-search-a-2d-matrix-ii) |
+| [0287-find-the-duplicate-number](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0410-split-array-largest-sum](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/0410-split-array-largest-sum) |
@@ -315,6 +317,7 @@ To improve problem-solving skills and prepare for technical interviews.
 | [0067-add-binary](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/0067-add-binary) |
 | [0190-reverse-bits](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/0191-number-of-1-bits) |
+| [0287-find-the-duplicate-number](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/0287-find-the-duplicate-number) |
 | [0645-set-mismatch](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/0645-set-mismatch) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/3644-maximum-k-to-sort-a-permutation) |
@@ -332,6 +335,7 @@ To improve problem-solving skills and prepare for technical interviews.
 | [0162-find-peak-element](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/0162-find-peak-element) |
 | [0209-minimum-size-subarray-sum](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/0209-minimum-size-subarray-sum) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/0240-search-a-2d-matrix-ii) |
+| [0287-find-the-duplicate-number](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0410-split-array-largest-sum](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/0410-split-array-largest-sum) |
@@ -549,6 +553,7 @@ To improve problem-solving skills and prepare for technical interviews.
 | ------- |
 | [0141-linked-list-cycle](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/0142-linked-list-cycle-ii) |
+| [0287-find-the-duplicate-number](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/0287-find-the-duplicate-number) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -565,4 +570,8 @@ To improve problem-solving skills and prepare for technical interviews.
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/0319-bulb-switcher) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/0287-find-the-duplicate-number) |
 <!---LeetCode Topics End-->
