@@ -93,6 +93,7 @@ To improve problem-solving skills and prepare for technical interviews.
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
 | [2000-reverse-prefix-of-word](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/2000-reverse-prefix-of-word) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/2243-calculate-digit-sum-of-a-string) |
@@ -166,6 +167,7 @@ To improve problem-solving skills and prepare for technical interviews.
 | [1816-truncate-sentence](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/1816-truncate-sentence) |
 | [1901-find-a-peak-element-ii](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/1901-find-a-peak-element-ii) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2150-find-all-lonely-numbers-in-the-array](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/2150-find-all-lonely-numbers-in-the-array) |
@@ -235,6 +237,7 @@ To improve problem-solving skills and prepare for technical interviews.
 | [0645-set-mismatch](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/0645-set-mismatch) |
 | [0817-linked-list-components](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/0817-linked-list-components) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2150-find-all-lonely-numbers-in-the-array](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/2150-find-all-lonely-numbers-in-the-array) |
 | [2295-replace-elements-in-an-array](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/2295-replace-elements-in-an-array) |
 | [2540-minimum-common-value](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/2540-minimum-common-value) |
@@ -509,6 +512,7 @@ To improve problem-solving skills and prepare for technical interviews.
 |  |
 | ------- |
 | [1603-design-parking-system](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/1603-design-parking-system) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2150-find-all-lonely-numbers-in-the-array](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/2150-find-all-lonely-numbers-in-the-array) |
 ## Binary Indexed Tree
 |  |
