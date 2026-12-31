@@ -580,4 +580,8 @@ To improve problem-solving skills and prepare for technical interviews.
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/0287-find-the-duplicate-number) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
