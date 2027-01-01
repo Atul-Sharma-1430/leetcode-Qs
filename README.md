@@ -325,6 +325,7 @@ To improve problem-solving skills and prepare for technical interviews.
 | [0190-reverse-bits](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/0191-number-of-1-bits) |
 | [0287-find-the-duplicate-number](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/0287-find-the-duplicate-number) |
+| [0461-hamming-distance](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/0461-hamming-distance) |
 | [0645-set-mismatch](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/0645-set-mismatch) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/3644-maximum-k-to-sort-a-permutation) |
