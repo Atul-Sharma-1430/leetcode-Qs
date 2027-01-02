@@ -269,6 +269,7 @@ To improve problem-solving skills and prepare for technical interviews.
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/3789-minimum-cost-to-acquire-required-items) |
+| [4000-largest-integer-with-given-digit-sum](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/4000-largest-integer-with-given-digit-sum) |
 ## Quicksort
 |  |
 | ------- |
@@ -308,6 +309,7 @@ To improve problem-solving skills and prepare for technical interviews.
 | [3871-count-commas-in-range-ii](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/3871-count-commas-in-range-ii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/3875-construct-uniform-parity-array-i) |
 | [3886-sum-of-sortable-integers](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/3886-sum-of-sortable-integers) |
+| [4000-largest-integer-with-given-digit-sum](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/4000-largest-integer-with-given-digit-sum) |
 | [4010-maximize-pair-strength-using-gcd](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/4010-maximize-pair-strength-using-gcd) |
 ## Enumeration
 |  |
