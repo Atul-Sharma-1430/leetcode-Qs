@@ -88,6 +88,7 @@ To improve problem-solving skills and prepare for technical interviews.
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1768-merge-strings-alternately](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/1768-merge-strings-alternately) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/1796-second-largest-digit-in-a-string) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1816-truncate-sentence](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/1816-truncate-sentence) |
 | [1844-replace-all-digits-with-characters](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/1844-replace-all-digits-with-characters) |
@@ -239,6 +240,7 @@ To improve problem-solving skills and prepare for technical interviews.
 | [0350-intersection-of-two-arrays-ii](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0645-set-mismatch](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/0645-set-mismatch) |
 | [0817-linked-list-components](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/0817-linked-list-components) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/1796-second-largest-digit-in-a-string) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2150-find-all-lonely-numbers-in-the-array](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/2150-find-all-lonely-numbers-in-the-array) |
