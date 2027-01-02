@@ -140,6 +140,7 @@ To improve problem-solving skills and prepare for technical interviews.
 | [0075-sort-colors](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/0075-sort-colors) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/0088-merge-sorted-array) |
+| [0137-single-number-ii](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/0137-single-number-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/0162-find-peak-element) |
 | [0209-minimum-size-subarray-sum](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/0209-minimum-size-subarray-sum) |
@@ -326,6 +327,7 @@ To improve problem-solving skills and prepare for technical interviews.
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/0067-add-binary) |
+| [0137-single-number-ii](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/0137-single-number-ii) |
 | [0190-reverse-bits](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/0191-number-of-1-bits) |
 | [0287-find-the-duplicate-number](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/0287-find-the-duplicate-number) |
