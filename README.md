@@ -332,6 +332,7 @@ To improve problem-solving skills and prepare for technical interviews.
 | [0461-hamming-distance](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/0461-hamming-distance) |
 | [0645-set-mismatch](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/0645-set-mismatch) |
 | [0693-binary-number-with-alternating-bits](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/0693-binary-number-with-alternating-bits) |
+| [2220-minimum-bit-flips-to-convert-number](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/2220-minimum-bit-flips-to-convert-number) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [4030-check-ascii-palindromic](https://github.com/Atul-Sharma-1430/leetcode-Qs/tree/master/4030-check-ascii-palindromic) |
